@@ -1,0 +1,68 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/spectator_scene.gd" id="1"]
+
+[node name="Spectator" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="BoardContainer" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HUD" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="TurnLabel" type="Label" parent="HUD"]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = 300.0
+offset_bottom = 30.0
+text = "观战模式 - 等待状态..."
+
+[node name="PhaseLabel" type="Label" parent="HUD"]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 35.0
+offset_right = 300.0
+offset_bottom = 55.0
+
+[node name="InfoLabel" type="Label" parent="HUD"]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 60.0
+offset_right = 230.0
+offset_bottom = 80.0
+text = "观战模式"
+
+[node name="ActionLog" type="RichTextLabel" parent="HUD"]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 400.0
+offset_right = 230.0
+offset_bottom = 650.0
+bbcode_enabled = true
+
+[node name="BackButton" type="Button" parent="HUD"]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 660.0
+offset_right = 100.0
+offset_bottom = 690.0
+text = "返回"
